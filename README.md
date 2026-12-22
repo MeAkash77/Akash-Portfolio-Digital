@@ -59,7 +59,7 @@ Motion · Supabase (Postgres, Auth, RLS, Edge Functions) · Vercel
 ## Quick start
 
 ```bash
-git clone https://github.com/HasnainIrfan/myportfolio.git
+git clone https://github.com/MeAkash77/Akash-Portfolio-Digital.git
 cd myportfolio
 npm install
 npm run dev
