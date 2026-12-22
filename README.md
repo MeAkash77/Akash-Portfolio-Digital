@@ -16,7 +16,7 @@ Tailwind CSS v4.
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e.svg)](LICENSE)
 
-[![Developer portfolio website template with 3D animated hero, built with Next.js, Three.js and Tailwind CSS](<img width="959" height="440" alt="Screenshot 2026-12-22 142922" src="https://github.com/user-attachments/assets/0a0e84ae-f5cf-46c0-b28f-5e7a2cc41826" />)](https://www.hasnainirfan.com)
+<img width="959" height="440" alt="Screenshot 2026-12-22 142922" src="https://github.com/user-attachments/assets/0a0e84ae-f5cf-46c0-b28f-5e7a2cc41826" />
 
 </div>
 
