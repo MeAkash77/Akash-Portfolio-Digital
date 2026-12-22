@@ -1,4 +1,8 @@
-import { type CSSProperties, type HTMLAttributes, type RefObject } from "react";
+import {
+  type CSSProperties,
+  type HTMLAttributes,
+  type RefObject,
+} from "react";
 
 export interface ProjectTag {
   id: number;
@@ -13,6 +17,10 @@ export interface Project {
   description: string;
   subDescription: string[];
   href: string;
+
+  // GitHub repository URL (optional)
+  github?: string;
+
   logo: string;
   image: string;
   tags: ProjectTag[];
